@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="hu">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description"
+        content="Részletes, magyar nyelvű Substance 3D Painter 2026 tudástár: UV, Texture Set, baking, layer stack, smart materials, PBR és export. Interaktív keresővel és tanulási útvonallal.">
+    <title>Substance Painter 2026 – Tudástár</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="app">
+        <div class="mobile-scrim" id="scrim"></div>
+        <aside class="sidebar" id="sidebar">
+            <div class="brand">
+                <div class="brand-mark">SP</div>
+                <div>
+                    <div class="brand-title">SUBSTANCE LAB</div>
+                    <div class="brand-sub">Painter tudástár</div>
+                </div>
+            </div>
+            <div class="side-label">Munkaterület</div>
+            <nav class="nav" id="mainNav">
+                <button class="active" data-view="home"><span class="nav-ico">▦</span> Áttekintés <span
+                        class="nav-count">⌂</span></button>
+                <button data-view="path"><span class="nav-ico">◎</span> Tanulási útvonal</button>
+                <button data-view="all"><span class="nav-ico">▤</span> Összes lecke <span class="nav-count"
+                        id="navLessonCount">43</span></button>
+            </nav>
+            <div class="side-label">Témakörök</div>
+            <nav class="nav" id="moduleNav"></nav>
+            <div class="side-label">Gyors elérés</div>
+            <nav class="nav">
+                <button data-view="latest"><span class="nav-ico">✦</span> 2026 újdonságok</button>
+                <button data-view="saved"><span class="nav-ico">☆</span> Elvégzett leckék <span class="nav-count"
+                        id="doneCountNav">0</span></button>
+            </nav>
+            <div class="sidebar-bottom">
+                <div class="version-chip"><span class="status-dot"></span> VERZIÓ 12.2.0 · STABIL</div>
+                <div>Magyar nyelvű, offline is használható tananyag.</div>
+                <div style="margin-top:7px">Tartalomellenőrzés: 2026. 11. 26.</div>
+            </div>
+        </aside>
+        <main class="main">
+            <header class="topbar">
+                <div style="display:flex;align-items:center;gap:12px"><button class="menu-btn" id="menuBtn"
+                        aria-label="Menü megnyitása">☰</button>
+                    <div class="crumb"><span>Substance Lab</span>　/　<strong id="crumbCurrent">Áttekintés</strong></div>
+                </div>
+                <div class="top-actions"><span class="top-note">Adobe Substance 3D Painter · 2026</span><button
+                        class="btn small ghost" id="focusSearch">⌕ Keresés <span class="kbd">Ctrl K</span></button>
+                </div>
+            </header>
+            <div class="content" id="content"></div>
+        </main>
+    </div>
+    <script src="app.js" defer></script>
+</body>
+
+</html>
